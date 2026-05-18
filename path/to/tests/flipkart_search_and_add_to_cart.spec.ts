@@ -3,7 +3,8 @@ import { test, expect } from '@playwright/test';
 /**
  * Test case for searching and adding an iPhone 17 to the cart on Flipkart.
  */
-test('Search and Add to Cart on Flipkart', async ({ page }) => {
+test.describe('Search and Add to Cart on Flipkart', () => {
+  test('should search for iPhone 17 and add it to the cart', async ({ page }) => {
   // Navigate to Flipkart homepage
   await page.goto('https://www.flipkart.com');
   console.log('Navigated to Flipkart homepage');
@@ -26,5 +27,6 @@ test('Search and Add to Cart on Flipkart', async ({ page }) => {
 
   // Attempt to click 'Add to Cart' button
   // Note: The actual selector for 'Add to Cart' button is not provided, so this step is a placeholder
-  console.log('Attempted to click Add to Cart button');
+  // Placeholder for 'Add to Cart' button click action
+    console.log('Attempted to click Add to Cart button');
 });
